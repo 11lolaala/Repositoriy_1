@@ -1,0 +1,3 @@
+C:/Users/Admin/Desktop/TravelRegister/build/CMakeFiles/TravelRegister.dir
+C:/Users/Admin/Desktop/TravelRegister/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Admin/Desktop/TravelRegister/build/CMakeFiles/ZERO_CHECK.dir
